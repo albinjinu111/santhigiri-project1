@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>~*~ MY AWESOME WEBSITE ~*~</title>
+<style>
+  body {
+    background-color: lime;
+    font-family: "Comic Sans MS", cursive;
+    color: purple;
+    cursor: crosshair;
+  }
+  h1 {
+    font-size: 70px;
+    color: red;
+    text-align: center;
+    text-shadow: 5px 5px yellow;
+    border: 10px dotted blue;
+    background: orange;
+  }
+  h2 {
+    color: hotpink;
+    background: black;
+    font-size: 45px;
+    text-decoration: underline wavy;
+  }
+  p {
+    font-size: 27px;
+    background: cyan;
+    border: 5px ridge magenta;
+    padding: 3px;
+    margin: 30px;
+  }
+  nav {
+    background: yellow;
+    border: 8px double red;
+    text-align: center;
+    padding: 10px;
+  }
+  button {
+    font-size: 25px;
+    background: red;
+    color: lime;
+    border: 6px outset gold;
+    margin: 5px;
+    font-family: "Comic Sans MS", cursive;
+  }
+  button:hover {
+    background: blue;
+    transform: rotate(10deg) scale(1.3);
+  }
+  .page { display: none; }
+  .page.active { display: block; }
+  img { border: 10px solid pink; width: 300px; }
+  .rainbow {
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(to right, red, orange, yellow, green, blue, purple);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .blink { animation: blinker 0.5s infinite; color: red; font-size: 30px; }
+  @keyframes blinker { 50% { opacity: 0; } }
+  footer {
+    background: brown;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    border: 4px dashed white;
+  }
+</style>
+</head>
+<body>
+
+<h1>WELCOME 2 MY WEBSITE!!!</h1>
+
+<marquee style="font-size:30px; background:pink;">
+  *** THIS SITE IS THE BEST SITE EVER *** NO CAP *** BEST VIEWED ON MY COMPUTER ***
+</marquee>
+
+<nav>
+  <button onclick="show(1)">HOME</button>
+  <button onclick="show(2)">ABOUT ME</button>
+  <button onclick="show(3)">MY PETS</button>
+  <button onclick="show(4)">FAV FOODS</button>
+  <button onclick="show(5)">CONTACT</button>
+</nav>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h2>Home Page</h2>
+  <p class="rainbow">HELLO!!! I MADE THIS MYSELF</p>
+  <p>This is my website. It has 5 pages. I worked on it for like 2 hours during lunch and study hall. Some people say it looks bad but they are just jealous.</p>
+  <p class="blink">!!! UNDER CONSTRUCTION !!!</p>
+  <p>Fun fact: a group of flamingos is called a flamboyance. Also I beat level 47 on my phone game yesterday.</p>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h2>About Me</h2>
+  <p>My name is [REDACTED] and I am 13 years old. I like video games, pizza, and sleeping. My favorite subject is lunch.</p>
+  <p>My hobbies: skateboarding (I fell 4 times), drawing (mostly sharks), and arguing about which Minecraft mob is the best (it's the axolotl).</p>
+  <p>One day I will be a famous youtuber or a scientist or a dog.</p>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h2>My Pets</h2>
+  <p>I have a dog named Biscuit. He is 3 and he eats socks. I also have a fish named Steve who does nothing all day. Respect.</p>
+  <p>My cat Mr. Fluffington hates everyone except me. He once knocked a whole cup of water off the table and looked me dead in the eyes.</p>
+  <p class="rainbow">PETS ARE COOL</p>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <h2>Fav Foods</h2>
+  <p>Top 5 Foods Ranked:</p>
+  <p>1. Pizza (obviously)<br>2. Chicken nuggets<br>3. Mac and cheese<br>4. Tacos<br>5. Cereal at 11pm</p>
+  <p>Foods I hate: broccoli, mushrooms, and anything that is "healthy".</p>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <h2>Contact</h2>
+  <p>Wanna talk to me? Too bad, I don't have a contact form. Just yell really loud and maybe I will hear you.</p>
+  <p class="blink">SIGN MY GUESTBOOK!!! (it doesn't work)</p>
+  <p>Thanks for visiting!!! You are visitor number 000007.</p>
+</div>
+
+<footer>
+  <p style="background:brown; border:none; font-size:12px;">© 2026 me. all rights reserved. dont steal my website.</p>
+</footer>
+
+<script>
+  function show(n) {
+    var pages = document.getElementsByClassName("page");
+    for (var i = 0; i < pages.length; i++) {
+      pages[i].classList.remove("active");
+    }
+    document.getElementById("page" + n).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
